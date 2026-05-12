@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FraudSafe Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="top-nav">
+      <div class="brand">FraudSafe Store</div>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#checkout">Checkout</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <p class="pill">Smart checkout demo for fraud detection</p>
+        <h1>Shopify-style storefront connected to your fraud model</h1>
+        <p>
+          Add products, enter card details, and submit a realistic transaction. Card details are
+          verified first, then your model predicts fraud risk.
+        </p>
+      </div>
+      <div class="hero-card">
+        <div class="hero-kpi"><span>Layer 1</span><b>Card Authentication</b></div>
+        <div class="hero-kpi"><span>Layer 2</span><b>Fraud Prediction Model</b></div>
+      </div>
+    </section>
+
+    <main class="layout">
+      <section id="products" class="panel">
+        <h2>Products</h2>
+        <div id="productsGrid" class="products-grid"></div>
+      </section>
+
+      <section id="checkout" class="panel">
+        <h2>Checkout</h2>
+        <div class="checkout-grid">
+          <div>
+            <h3>Customer & Transaction</h3>
+            <div class="form-grid">
+              <label>Transaction Channel
+                <input id="transaction_channel" list="channel_suggestions" placeholder="ecommerce" />
+                <datalist id="channel_suggestions">
+                  <option value="ecommerce"></option>
+                  <option value="online_purchase"></option>
+                  <option value="mobile_app"></option>
+                  <option value="utility_bill_payment"></option>
+                  <option value="atm_withdrawal"></option>
+                  <option value="p2p_transfer"></option>
+                </datalist>
+              </label>
+              <label>Date
+                <input id="txn_date" type="date" />
+              </label>
+              <label>Time
+                <input id="txn_time" type="time" step="1" />
+              </label>
+              <label>Payment Method
+                <input id="payment_method" list="payment_suggestions" placeholder="card" value="card" />
+                <datalist id="payment_suggestions">
+                  <option value="card"></option>
+                  <option value="debit_card"></option>
+                  <option value="credit_card"></option>
+                  <option value="bank_transfer"></option>
+                  <option value="wallet"></option>
+                </datalist>
+              </label>
+              <label>Device Type
+                <input id="device_type" list="device_suggestions" placeholder="mobile" />
+                <datalist id="device_suggestions">
+                  <option value="desktop"></option>
+                  <option value="mobile"></option>
+                  <option value="tablet"></option>
+                </datalist>
+              </label>
+              <label>Merchant Category
+                <input id="merchant_category" list="merchant_suggestions" placeholder="electronics" />
+                <datalist id="merchant_suggestions">
+                  <option value="retail"></option>
+                  <option value="electronics"></option>
+                  <option value="fashion"></option>
+                  <option value="grocery"></option>
+                  <option value="utilities"></option>
+                </datalist>
+              </label>
+              <label>Device / Transaction Location
+                <input id="device_location" placeholder="Karachi" />
+              </label>
+              <label>IP Location
+                <input id="ip_location" placeholder="Karachi, Pakistan" />
+              </label>
+            </div>
+
+            <h3>Payment Details</h3>
+            <div class="form-grid">
+              <label>Card Holder Name <input id="cardholder_name" placeholder="Ali Raza" /></label>
+              <label>Card Number <input id="card_number" placeholder="4111 1111 1111 1111" /></label>
+              <label>CVV <input id="cvv" placeholder="123" /></label>
+              <label>Expiry Month <input id="expiry_month" placeholder="04" /></label>
+              <label>Expiry Year <input id="expiry_year" placeholder="2028" /></label>
+            </div>
+          </div>
+
+          <aside>
+            <h3>Order Summary</h3>
+            <div id="cartItems" class="cart-items"></div>
+            <div class="summary">
+              <div><span>Subtotal</span> <b id="subtotal">PKR 0</b></div>
+              <div><span>Tax (4%)</span> <b id="tax">PKR 0</b></div>
+              <div><span>Delivery</span> <b id="delivery">PKR 0</b></div>
+              <div class="grand"><span>Total</span> <b id="total">PKR 0</b></div>
+            </div>
+            <button id="submitBtn" class="btn-primary">Submit Transaction</button>
+            <p class="note">IP Address: <span id="ipAddress">unknown</span></p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Result</h2>
+        <div id="resultBox" class="result muted">Submit a transaction to see layered decision output.</div>
+      </section>
+
+      <section id="otpPanel" class="panel" style="display:none;">
+        <h2>OTP Verification</h2>
+        <div class="muted" style="margin-bottom: 10px;">
+          Unusual activity detected. Enter the OTP sent to your email.
+        </div>
+        <div class="form-grid">
+          <label>Transaction ID
+            <input id="otp_transaction_id" readonly />
+          </label>
+          <label>OTP (6 digits)
+            <input id="otp_code" inputmode="numeric" maxlength="6" placeholder="123456" />
+          </label>
+        </div>
+        <div style="display:flex; gap:10px; margin-top: 10px; flex-wrap: wrap;">
+          <button id="otpSubmitBtn" class="btn-primary" style="max-width: 220px;">Verify OTP</button>
+          <button id="otpResendBtn" class="btn-add" style="max-width: 220px;" disabled>Resend OTP</button>
+          <div class="muted" style="align-self:center;">Expires in <b id="otpTimer">60</b>s</div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
