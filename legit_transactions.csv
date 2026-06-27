@@ -120,8 +120,7 @@ U1,regular,1678.61,mobile_topup,easypaisa,2025-06-20 13:46:10,mobile_topup,PKR,t
 U1,regular,1673.53,ecommerce,mastercard,2025-06-23 17:21:08,food,PKR,desktop,Shikarpur,Shikarpur,1.0,1560.9355462184874,1.2941176470588236,112.59445378151258,0,0,0,0,0,0,0
 U1,regular,1249.66,mobile_topup,jazzcash,2025-06-23 23:10:10,mobile_topup,PKR,desktop,Vehari,Vehari,2.0,1558.3415833333331,1.3,308.68158333333326,0,0,0,0,0,0,0
 U1,regular,1450.19,p2p_transfer,bank_transfer,2025-06-30 02:24:09,digital_goods,PKR,desktop,Mianwali,Mianwali,1.0,1557.4477685950412,1.2975206611570247,107.25776859504116,0,0,0,1,0,1,0
-U1,regular,171581.28,ecommerceasdasdsdfsdfd,cardsdfzsdzdzsdfsdf sdzf sdf,2026-05-01 17:34:52,electronicssdzdsdzsdfsdfsd,PKR,sdfzsdfzsfssdzsdmobile,Lahore,Lahore,1.0,4322.062926829268,1.2926829268292683,167259.21707317073,0,0,0,0,0,0,0
-U1,regular,5597.96,p2p_transfer,bank_transfer,2026-05-02 17:34:52,digital_goods,PKR,mobile,Lahore,Lahore,1.0,7703.579516129032,1.2983870967741935,2105.619516129032,0,0,0,0,1,0,0
+U1,regular,1699.0,ecommerce,mastercard,2026-05-04 05:22:44,electronics,PKR,desktop,Karachi,Karachi,1.0,1558.6080327868851,1.2950819672131149,140.39196721311487,0,0,1,0,0,0,0
 U2,regular,935.37,internet_banking,bank_transfer,2025-01-01 16:39:13,utilities,PKR,desktop,Taxila,Taxila,1.0,935.37,1.0,0.0,0,0,0,0,0,0,0
 U2,regular,1309.24,mobile_app,jazzcash,2025-01-05 22:06:44,food,PKR,laptop,Sialkot,Sialkot,1.0,1122.305,1.0,186.935,0,1,1,1,1,0,0
 U2,regular,1289.26,mobile_topup,bank_transfer,2025-01-08 03:47:04,mobile_topup,PKR,tablet,Lahore,Lahore,1.0,1177.9566666666667,1.0,111.30333333333328,0,1,1,0,0,1,0
@@ -2479,10 +2478,8 @@ U19,businessman,130204.01,mobile_app,easypaisa,2025-06-27 19:16:03,groceries,PKR
 U19,businessman,116779.34,internet_banking,bank_transfer,2025-06-27 22:52:40,food,PKR,tablet,Umerkot,Umerkot,4.0,123992.7880152672,1.3587786259541983,7213.448015267189,0,0,0,0,0,0,0
 U19,businessman,162177.43,pos_swipe,debit_card,2025-06-28 14:16:16,digital_goods,PKR,tablet,Lahore,Lahore,1.0,124282.0656060606,1.356060606060606,37895.36439393938,0,0,1,1,1,0,0
 U19,businessman,146464.18,internet_banking,bank_transfer,2025-06-30 12:52:12,electronics,PKR,tablet,Jhang,Jhang,1.0,124448.84842105264,1.3533834586466165,22015.33157894736,0,0,0,0,0,0,0
-U19,businessman,126346.48,pos_swipe,debit_card,2026-05-01 17:06:08,groceries,PKR,tablet,Lahore,Lahore,1.0,124463.00985074628,1.3507462686567164,1883.470149253728,0,0,0,0,0,0,0
-U19,businessman,119588.56,internet_banking,bank_transfer,2026-05-02 18:01:40,electronics,PKR,mobile,Lahore,Lahore,1.0,124426.9028148148,1.348148148148148,4838.342814814809,0,1,0,0,1,0,0
-U19,businessman,142466.48,internet_banking,bank_transfer,2026-05-02 18:01:40,electronics,PKR,mobile,Lahore,Lahore,2.0,124559.54676470588,1.3529411764705883,17906.933235294127,0,0,0,0,1,0,0
-U19,businessman,305726.72,internet_bankingsdf z,bank_transfercsdz,2026-05-02 18:01:40,electronicssdczsdf,PKR,mobile,Lahore,Lahore,3.0,127185.15797101447,1.3768115942028984,178541.5620289855,0,0,0,0,1,0,0
+U19,businessman,113607.52,ecommerce,easypaisa,2026-05-04 05:22:44,groceries,PKR,laptop,Karachi,Karachi,1.0,124367.94298507462,1.3507462686567164,10760.42298507462,0,0,0,0,0,0,0
+U19,businessman,205901.28,ecommerce,debit_card,2026-06-03 06:12:50,electronics,PKR,tablet,Karachi,Karachi,1.0,124971.89362962963,1.348148148148148,80929.38637037037,0,0,0,0,0,0,0
 U20,traveler,22811.71,utility_bill_payment,sadapay,2025-01-02 08:05:02,utilities,PKR,desktop,Quetta,Quetta,1.0,22811.71,1.0,0.0,0,0,0,0,0,0,0
 U20,traveler,16543.73,p2p_transfer,easypaisa,2025-01-02 12:42:26,digital_goods,PKR,laptop,Gujrat,Gujrat,2.0,19677.72,1.5,3133.9900000000016,0,1,1,1,0,0,0
 U20,traveler,23824.46,mobile_topup,sadapay,2025-01-02 14:21:40,mobile_topup,PKR,laptop,Layyah,Layyah,3.0,21059.966666666664,2.0,2764.493333333336,0,0,1,0,0,0,0

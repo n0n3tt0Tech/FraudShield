@@ -23766,5 +23766,1471 @@
         "otp_status": "verified",
         "otp_error": null,
         "training_quarantined": false
+    },
+    {
+        "transaction_id": "34f57fc6-8aa4-49e0-933e-8660a29a17b0",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-01 12:39:02",
+        "transaction_channel": "ecommerce",
+        "payment_method": "card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 2972.6050406504064,
+        "avg_transaction_frequency_used": 1.2926829268292683,
+        "avg_transaction_amount_next": 2962.3340322580643,
+        "avg_transaction_frequency_next": 1.2983870967741935,
+        "legit_count_next": 124,
+        "reconstruction_error": 0.01713435724377632,
+        "threshold": 0.01967411758378148,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "ee60944a-a5f0-4633-a9ab-a4dd8332cca0",
+        "user_id": "U1",
+        "amount": 134403.36,
+        "timestamp": "2026-05-01 12:39:02",
+        "transaction_channel": "ecommerce",
+        "payment_method": "carddfd",
+        "merchant_category": "electronicsdzfddf",
+        "device_type": "mobilesdfzsdfs",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 2962.3340322580643,
+        "avg_transaction_frequency_used": 1.2983870967741935,
+        "avg_transaction_amount_next": 4013.86224,
+        "avg_transaction_frequency_next": 1.312,
+        "legit_count_next": 125,
+        "reconstruction_error": 0.024966517463326454,
+        "threshold": 0.01967411758378148,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                1.2422910928726196
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9540321230888367
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9525588154792786
+            ],
+            [
+                "Device_Change",
+                0.7877552509307861
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.6205698847770691
+            ],
+            [
+                "DayOfWeek",
+                0.1892337203025818
+            ],
+            [
+                "Transaction_Amount",
+                0.18403421342372894
+            ],
+            [
+                "Merchant_Change",
+                0.10936629772186279
+            ],
+            [
+                "Transaction_Frequency",
+                0.08431718498468399
+            ],
+            [
+                "Payment_Method_Change",
+                0.0722050741314888
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "ee60944a-a5f0-4633-a9ab-a4dd8332cca0",
+        "user_id": "U1",
+        "amount": 134403.36,
+        "timestamp": "2026-05-01 12:39:02",
+        "transaction_channel": "ecommerce",
+        "payment_method": "carddfd",
+        "merchant_category": "electronicsdzfddf",
+        "device_type": "mobilesdfzsdfs",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 2962.3340322580643,
+        "avg_transaction_frequency_used": 1.2983870967741935,
+        "avg_transaction_amount_next": 4013.86224,
+        "avg_transaction_frequency_next": 1.312,
+        "legit_count_next": 125,
+        "reconstruction_error": 0.024966517463326454,
+        "threshold": 0.01967411758378148,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                1.2422910928726196
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9540321230888367
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9525588154792786
+            ],
+            [
+                "Device_Change",
+                0.7877552509307861
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.6205698847770691
+            ],
+            [
+                "DayOfWeek",
+                0.1892337203025818
+            ],
+            [
+                "Transaction_Amount",
+                0.18403421342372894
+            ],
+            [
+                "Merchant_Change",
+                0.10936629772186279
+            ],
+            [
+                "Transaction_Frequency",
+                0.08431718498468399
+            ],
+            [
+                "Payment_Method_Change",
+                0.0722050741314888
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "c748b375-1b39-4344-8dd2-6043000b67cb",
+        "user_id": "U19",
+        "amount": 112307.52,
+        "timestamp": "2026-05-01 12:46:03",
+        "transaction_channel": "ecommerce",
+        "payment_method": "card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Unknown",
+        "transaction_ip_address_location": "Unknown",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 125881.93489051094,
+        "avg_transaction_frequency_used": 1.364963503649635,
+        "avg_transaction_amount_next": 125783.56956521737,
+        "avg_transaction_frequency_next": 1.3695652173913044,
+        "legit_count_next": 138,
+        "reconstruction_error": 0.010971459560096264,
+        "threshold": 0.019832275435328485,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "2ce0584a-0434-47f2-9d89-9399ad2ab1d9",
+        "user_id": "U19",
+        "amount": 333801.52,
+        "timestamp": "2026-05-01 12:46:03",
+        "transaction_channel": "fsdfsdsafs",
+        "payment_method": "cardsdfsd fs",
+        "merchant_category": "electronicsdsfsfsef",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 125783.5695652174,
+        "avg_transaction_frequency_used": 1.3695652173913044,
+        "avg_transaction_amount_next": 127280.10158273383,
+        "avg_transaction_frequency_next": 1.381294964028777,
+        "legit_count_next": 139,
+        "reconstruction_error": 0.02542392536997795,
+        "threshold": 0.019832275435328485,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                2.432743787765503
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9185465574264526
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9185197353363037
+            ],
+            [
+                "Transaction_Amount",
+                0.5203830599784851
+            ],
+            [
+                "DayOfWeek",
+                0.17452044785022736
+            ],
+            [
+                "Payment_Method_Change",
+                0.1472262442111969
+            ],
+            [
+                "Transaction_Frequency",
+                0.11853198707103729
+            ],
+            [
+                "User_Category_businessman",
+                0.11771536618471146
+            ],
+            [
+                "Is_Night",
+                0.047442905604839325
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.042622800916433334
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "2ce0584a-0434-47f2-9d89-9399ad2ab1d9",
+        "user_id": "U19",
+        "amount": 333801.52,
+        "timestamp": "2026-05-01 12:46:03",
+        "transaction_channel": "fsdfsdsafs",
+        "payment_method": "cardsdfsd fs",
+        "merchant_category": "electronicsdsfsfsef",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 125783.5695652174,
+        "avg_transaction_frequency_used": 1.3695652173913044,
+        "avg_transaction_amount_next": 127280.10158273383,
+        "avg_transaction_frequency_next": 1.381294964028777,
+        "legit_count_next": 139,
+        "reconstruction_error": 0.02542392536997795,
+        "threshold": 0.019832275435328485,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                2.432743787765503
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9185465574264526
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9185197353363037
+            ],
+            [
+                "Transaction_Amount",
+                0.5203830599784851
+            ],
+            [
+                "DayOfWeek",
+                0.17452044785022736
+            ],
+            [
+                "Payment_Method_Change",
+                0.1472262442111969
+            ],
+            [
+                "Transaction_Frequency",
+                0.11853198707103729
+            ],
+            [
+                "User_Category_businessman",
+                0.11771536618471146
+            ],
+            [
+                "Is_Night",
+                0.047442905604839325
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.042622800916433334
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "62cddcb3-77e6-41ea-a26c-ff6490e9b877",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-02 12:51:39",
+        "transaction_channel": "ecommerce",
+        "payment_method": "card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 4013.86224,
+        "avg_transaction_frequency_used": 1.312,
+        "avg_transaction_amount_next": 3995.4903174603173,
+        "avg_transaction_frequency_next": 1.3174603174603174,
+        "legit_count_next": 126,
+        "reconstruction_error": 0.016764448955655098,
+        "threshold": 0.01967411758378148,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "38cc806a-a93d-42fe-8609-33464b949e92",
+        "user_id": "U1",
+        "amount": 102168.56,
+        "timestamp": "2026-05-02 12:51:39",
+        "transaction_channel": "ecommercedsfsdf",
+        "payment_method": "carddffg",
+        "merchant_category": "electronicssdfsdfdfgd",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 3995.4903174603173,
+        "avg_transaction_frequency_used": 1.3174603174603174,
+        "avg_transaction_amount_next": 4768.506614173228,
+        "avg_transaction_frequency_next": 1.330708661417323,
+        "legit_count_next": 127,
+        "reconstruction_error": 0.017717329785227776,
+        "threshold": 0.01967411758378148,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "d4d6e130-b9b5-41b7-a433-fc0f5faf3b63",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-01 12:59:27",
+        "transaction_channel": "ecommerce",
+        "payment_method": "card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 1557.4477685950412,
+        "avg_transaction_frequency_used": 1.2975206611570247,
+        "avg_transaction_amount_next": 1558.6080327868851,
+        "avg_transaction_frequency_next": 1.2950819672131149,
+        "legit_count_next": 122,
+        "reconstruction_error": 0.016497118398547173,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "ebd7e0ad-8a0f-453b-810d-6cb3c7b3ecf6",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-01 12:59:27",
+        "transaction_channel": "ecommerce",
+        "payment_method": "card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 1558.6080327868851,
+        "avg_transaction_frequency_used": 1.2950819672131149,
+        "avg_transaction_amount_next": 1559.749430894309,
+        "avg_transaction_frequency_next": 1.3008130081300813,
+        "legit_count_next": 123,
+        "reconstruction_error": 0.015898508951067924,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "8502e295-ad75-4fd8-b765-94b22ef3fe13",
+        "user_id": "U1",
+        "amount": 138567.52,
+        "timestamp": "2026-05-01 12:59:27",
+        "transaction_channel": "dsfsdvfdafeweadseda",
+        "payment_method": "cardfsefasfe",
+        "merchant_category": "efasevfsefve",
+        "device_type": "fsefvsef",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 1559.749430894309,
+        "avg_transaction_frequency_used": 1.3008130081300813,
+        "avg_transaction_amount_next": 2664.6508064516124,
+        "avg_transaction_frequency_next": 1.314516129032258,
+        "legit_count_next": 124,
+        "reconstruction_error": 0.023790407925844193,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                1.3938184976577759
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9511314034461975
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9439162015914917
+            ],
+            [
+                "Device_Change",
+                0.7186975479125977
+            ],
+            [
+                "Transaction_Amount",
+                0.27301961183547974
+            ],
+            [
+                "Is_Night",
+                0.13568446040153503
+            ],
+            [
+                "DayOfWeek",
+                0.12351188063621521
+            ],
+            [
+                "Transaction_Frequency",
+                0.12320437282323837
+            ],
+            [
+                "Payment_Method_Change",
+                0.08157618343830109
+            ],
+            [
+                "User_Category_regular",
+                0.04523077234625816
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "8502e295-ad75-4fd8-b765-94b22ef3fe13",
+        "user_id": "U1",
+        "amount": 138567.52,
+        "timestamp": "2026-05-01 12:59:27",
+        "transaction_channel": "dsfsdvfdafeweadseda",
+        "payment_method": "cardfsefasfe",
+        "merchant_category": "efasevfsefve",
+        "device_type": "fsefvsef",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 3.0,
+        "avg_transaction_amount_used": 1559.749430894309,
+        "avg_transaction_frequency_used": 1.3008130081300813,
+        "avg_transaction_amount_next": 2664.6508064516124,
+        "avg_transaction_frequency_next": 1.314516129032258,
+        "legit_count_next": 124,
+        "reconstruction_error": 0.023790407925844193,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                1.3938184976577759
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9511314034461975
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9439162015914917
+            ],
+            [
+                "Device_Change",
+                0.7186975479125977
+            ],
+            [
+                "Transaction_Amount",
+                0.27301961183547974
+            ],
+            [
+                "Is_Night",
+                0.13568446040153503
+            ],
+            [
+                "DayOfWeek",
+                0.12351188063621521
+            ],
+            [
+                "Transaction_Frequency",
+                0.12320437282323837
+            ],
+            [
+                "Payment_Method_Change",
+                0.08157618343830109
+            ],
+            [
+                "User_Category_regular",
+                0.04523077234625816
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "5c539f0a-109b-48f1-b3fb-aba499f5f21d",
+        "user_id": "U19",
+        "amount": 124785.44,
+        "timestamp": "2026-05-13 13:03:02",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "digital_goods",
+        "device_type": "tablet",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124448.84842105264,
+        "avg_transaction_frequency_used": 1.3533834586466165,
+        "avg_transaction_amount_next": 124451.36029850745,
+        "avg_transaction_frequency_next": 1.3507462686567164,
+        "legit_count_next": 134,
+        "reconstruction_error": 0.017259247601032257,
+        "threshold": 0.01907403273507953,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "7b098171-279f-4744-bf31-254cf644c27e",
+        "user_id": "U19",
+        "amount": 638496.56,
+        "timestamp": "2026-05-13 14:43:02",
+        "transaction_channel": "vdfvdfvds",
+        "payment_method": "dfvdfvsdkmfs",
+        "merchant_category": "sdfzsd_goodssdfzsd",
+        "device_type": "tabletsdzfsdfsdf",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 124451.36029850745,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 128259.10251851851,
+        "avg_transaction_frequency_next": 1.3555555555555556,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.08995935320854187,
+        "threshold": 0.01907403273507953,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                17.418684005737305
+            ],
+            [
+                "Transaction_Amount",
+                3.412954330444336
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9682942032814026
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9619576930999756
+            ],
+            [
+                "Device_Change",
+                0.7100000381469727
+            ],
+            [
+                "User_Category_businessman",
+                0.5235944390296936
+            ],
+            [
+                "Payment_Method_Change",
+                0.2084084004163742
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.1840505748987198
+            ],
+            [
+                "Is_Night",
+                0.08750183880329132
+            ],
+            [
+                "Merchant_Category_digital_goods",
+                0.04184310510754585
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "3e696e5e-47cb-4887-8a05-45c78c424d38",
+        "user_id": "U1",
+        "amount": 345234.24,
+        "timestamp": "2026-05-13 13:08:36",
+        "transaction_channel": "sdfsdfksdlkfjslijfiowejklmksmdlasdml",
+        "payment_method": "sdjfnskdjfhksdjfhskjfsdifjsi",
+        "merchant_category": "jsdnfkjsdnfksjfkssd,fnskdjfzsd",
+        "device_type": "vdfnvkdnfkjsdjkfsdjkfsdkfjsnkdjfnsk",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 2664.650806451613,
+        "avg_transaction_frequency_used": 1.314516129032258,
+        "avg_transaction_amount_next": 5405.20752,
+        "avg_transaction_frequency_next": 1.312,
+        "legit_count_next": 125,
+        "reconstruction_error": 0.05158231034874916,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                8.462796211242676
+            ],
+            [
+                "Transaction_Amount",
+                1.4387978315353394
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9583520293235779
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9570427536964417
+            ],
+            [
+                "Device_Change",
+                0.7059502005577087
+            ],
+            [
+                "User_Category_regular",
+                0.17031803727149963
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.10574431717395782
+            ],
+            [
+                "Is_Night",
+                0.09552987664937973
+            ],
+            [
+                "Payment_Method_Change",
+                0.09406590461730957
+            ],
+            [
+                "Merchant_Category_digital_goods",
+                0.03979230672121048
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "3e696e5e-47cb-4887-8a05-45c78c424d38",
+        "user_id": "U1",
+        "amount": 345234.24,
+        "timestamp": "2026-05-13 13:08:36",
+        "transaction_channel": "sdfsdfksdlkfjslijfiowejklmksmdlasdml",
+        "payment_method": "sdjfnskdjfhksdjfhskjfsdifjsi",
+        "merchant_category": "jsdnfkjsdnfksjfkssd,fnskdjfzsd",
+        "device_type": "vdfnvkdnfkjsdjkfsdjkfsdkfjsnkdjfnsk",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 2664.650806451613,
+        "avg_transaction_frequency_used": 1.314516129032258,
+        "avg_transaction_amount_next": 5405.20752,
+        "avg_transaction_frequency_next": 1.312,
+        "legit_count_next": 125,
+        "reconstruction_error": 0.05158231034874916,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                8.462796211242676
+            ],
+            [
+                "Transaction_Amount",
+                1.4387978315353394
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9583520293235779
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9570427536964417
+            ],
+            [
+                "Device_Change",
+                0.7059502005577087
+            ],
+            [
+                "User_Category_regular",
+                0.17031803727149963
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.10574431717395782
+            ],
+            [
+                "Is_Night",
+                0.09552987664937973
+            ],
+            [
+                "Payment_Method_Change",
+                0.09406590461730957
+            ],
+            [
+                "Merchant_Category_digital_goods",
+                0.03979230672121048
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "3e696e5e-47cb-4887-8a05-45c78c424d38",
+        "user_id": "U1",
+        "amount": 345234.24,
+        "timestamp": "2026-05-13 13:08:36",
+        "transaction_channel": "sdfsdfksdlkfjslijfiowejklmksmdlasdml",
+        "payment_method": "sdjfnskdjfhksdjfhskjfsdifjsi",
+        "merchant_category": "jsdnfkjsdnfksjfkssd,fnskdjfzsd",
+        "device_type": "vdfnvkdnfkjsdjkfsdjkfsdkfjsnkdjfnsk",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 2664.650806451613,
+        "avg_transaction_frequency_used": 1.314516129032258,
+        "avg_transaction_amount_next": 5405.20752,
+        "avg_transaction_frequency_next": 1.312,
+        "legit_count_next": 125,
+        "reconstruction_error": 0.05158231034874916,
+        "threshold": 0.01891005141660571,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                8.462796211242676
+            ],
+            [
+                "Transaction_Amount",
+                1.4387978315353394
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.9583520293235779
+            ],
+            [
+                "Device_Location_Lahore",
+                0.9570427536964417
+            ],
+            [
+                "Device_Change",
+                0.7059502005577087
+            ],
+            [
+                "User_Category_regular",
+                0.17031803727149963
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.10574431717395782
+            ],
+            [
+                "Is_Night",
+                0.09552987664937973
+            ],
+            [
+                "Payment_Method_Change",
+                0.09406590461730957
+            ],
+            [
+                "Merchant_Category_digital_goods",
+                0.03979230672121048
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": true
+    },
+    {
+        "transaction_id": "f5361e09-25c9-42dd-8664-3bf25dcfc37a",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-01 05:16:19",
+        "transaction_channel": "ecommerce",
+        "payment_method": "mastercard",
+        "merchant_category": "electronics",
+        "device_type": "desktop",
+        "device_location": "Lahore",
+        "transaction_ip_address_location": "Lahore",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 1557.4477685950412,
+        "avg_transaction_frequency_used": 1.2975206611570247,
+        "avg_transaction_amount_next": 1558.6080327868851,
+        "avg_transaction_frequency_next": 1.2950819672131149,
+        "legit_count_next": 122,
+        "reconstruction_error": 0.019692106172442436,
+        "threshold": 0.018867661710828543,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Device_Location_Lahore",
+                1.0021452903747559
+            ],
+            [
+                "Transaction_IP_Address_Location_Lahore",
+                0.977602481842041
+            ],
+            [
+                "Merchant_Category_electronics",
+                0.6303502917289734
+            ],
+            [
+                "Payment_Method_mastercard",
+                0.5697963833808899
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.46857401728630066
+            ],
+            [
+                "Merchant_Change",
+                0.1255367398262024
+            ],
+            [
+                "Hour",
+                0.09186205267906189
+            ],
+            [
+                "DayOfWeek",
+                0.06657103449106216
+            ],
+            [
+                "Is_Weekend",
+                0.038711413741111755
+            ],
+            [
+                "Is_Night",
+                0.015338210389018059
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "b2d784c1-cc34-4722-b04b-b5f5c7387f1c",
+        "user_id": "U1",
+        "amount": 1699.0,
+        "timestamp": "2026-05-04 05:22:44",
+        "transaction_channel": "ecommerce",
+        "payment_method": "mastercard",
+        "merchant_category": "electronics",
+        "device_type": "desktop",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 1557.4477685950412,
+        "avg_transaction_frequency_used": 1.2975206611570247,
+        "avg_transaction_amount_next": 1558.6080327868851,
+        "avg_transaction_frequency_next": 1.2950819672131149,
+        "legit_count_next": 122,
+        "reconstruction_error": 0.01997089385986328,
+        "threshold": 0.020157527178525925,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "a5524d3b-fd7d-4a70-8945-a9426c977ee1",
+        "user_id": "U19",
+        "amount": 113607.52,
+        "timestamp": "2026-05-04 05:22:44",
+        "transaction_channel": "ecommerce",
+        "payment_method": "easypaisa",
+        "merchant_category": "groceries",
+        "device_type": "laptop",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124448.84842105264,
+        "avg_transaction_frequency_used": 1.3533834586466165,
+        "avg_transaction_amount_next": 124367.94298507462,
+        "avg_transaction_frequency_next": 1.3507462686567164,
+        "legit_count_next": 134,
+        "reconstruction_error": 0.019594985991716385,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "b5762a11-fc9f-48f4-bfbf-78e64d9ad709",
+        "user_id": "U19",
+        "amount": 814503.04,
+        "timestamp": "2026-05-04 05:22:44",
+        "transaction_channel": "sdfsdfdrmflerlse",
+        "payment_method": "sdjfnjshefuseifuia",
+        "merchant_category": "sjdnfjsndfjsdfj",
+        "device_type": "laptop",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 129480.05481481481,
+        "avg_transaction_frequency_next": 1.3555555555555556,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.15438243746757507,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                33.670249938964844
+            ],
+            [
+                "Transaction_Amount",
+                7.2116265296936035
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                0.9841192960739136
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9394484758377075
+            ],
+            [
+                "User_Category_businessman",
+                0.41192108392715454
+            ],
+            [
+                "Payment_Method_Change",
+                0.3851485550403595
+            ],
+            [
+                "Hour",
+                0.3240243196487427
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.13282831013202667
+            ],
+            [
+                "DayOfWeek",
+                0.06825166940689087
+            ],
+            [
+                "Merchant_Change",
+                0.05015737935900688
+            ]
+        ],
+        "otp_status": "pending",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "b5762a11-fc9f-48f4-bfbf-78e64d9ad709",
+        "user_id": "U19",
+        "amount": 814503.04,
+        "timestamp": "2026-05-04 05:22:44",
+        "transaction_channel": "sdfsdfdrmflerlse",
+        "payment_method": "sdjfnjshefuseifuia",
+        "merchant_category": "sjdnfjsndfjsdfj",
+        "device_type": "laptop",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 129480.05481481481,
+        "avg_transaction_frequency_next": 1.3555555555555556,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.15438243746757507,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                33.670249938964844
+            ],
+            [
+                "Transaction_Amount",
+                7.2116265296936035
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                0.9841192960739136
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9394484758377075
+            ],
+            [
+                "User_Category_businessman",
+                0.41192108392715454
+            ],
+            [
+                "Payment_Method_Change",
+                0.3851485550403595
+            ],
+            [
+                "Hour",
+                0.3240243196487427
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.13282831013202667
+            ],
+            [
+                "DayOfWeek",
+                0.06825166940689087
+            ],
+            [
+                "Merchant_Change",
+                0.05015737935900688
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "b5762a11-fc9f-48f4-bfbf-78e64d9ad709",
+        "user_id": "U19",
+        "amount": 814503.04,
+        "timestamp": "2026-05-04 05:22:44",
+        "transaction_channel": "sdfsdfdrmflerlse",
+        "payment_method": "sdjfnjshefuseifuia",
+        "merchant_category": "sjdnfjsndfjsdfj",
+        "device_type": "laptop",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 129480.05481481481,
+        "avg_transaction_frequency_next": 1.3555555555555556,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.15438243746757507,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": false,
+        "confirmed_legit": true,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                33.670249938964844
+            ],
+            [
+                "Transaction_Amount",
+                7.2116265296936035
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                0.9841192960739136
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9394484758377075
+            ],
+            [
+                "User_Category_businessman",
+                0.41192108392715454
+            ],
+            [
+                "Payment_Method_Change",
+                0.3851485550403595
+            ],
+            [
+                "Hour",
+                0.3240243196487427
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.13282831013202667
+            ],
+            [
+                "DayOfWeek",
+                0.06825166940689087
+            ],
+            [
+                "Merchant_Change",
+                0.05015737935900688
+            ]
+        ],
+        "otp_status": "verified",
+        "otp_error": null,
+        "training_quarantined": true
+    },
+    {
+        "transaction_id": "09990868-365d-4d86-962d-fb9b852bdbf5",
+        "user_id": "U19",
+        "amount": 832957.84,
+        "timestamp": "2026-06-04 06:12:50",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "electronics",
+        "device_type": "tablet",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 129616.75703703704,
+        "avg_transaction_frequency_next": 1.348148148148148,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.16454140841960907,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                34.92551803588867
+            ],
+            [
+                "Transaction_Amount",
+                7.061534881591797
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                1.0114091634750366
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9972542524337769
+            ],
+            [
+                "User_Category_businessman",
+                0.7372404932975769
+            ],
+            [
+                "Merchant_Category_electronics",
+                0.7338781952857971
+            ],
+            [
+                "Payment_Method_debit_card",
+                0.6404144763946533
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.5933154821395874
+            ],
+            [
+                "Is_Weekend",
+                0.2543080151081085
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.2153274118900299
+            ]
+        ],
+        "otp_status": "blocked",
+        "otp_error": "missing_email; keys=['_transaction_id', 'transaction']; email=None; user_email=None",
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "b816b1f2-53a9-4c6d-b727-52468e2940f3",
+        "user_id": "U19",
+        "amount": 758084.08,
+        "timestamp": "2026-06-04 06:12:50",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "electronics",
+        "device_type": "tablet",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 129062.13659259258,
+        "avg_transaction_frequency_next": 1.348148148148148,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.13428577780723572,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                27.60875701904297
+            ],
+            [
+                "Transaction_Amount",
+                5.541509628295898
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                1.010897159576416
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9967153668403625
+            ],
+            [
+                "Merchant_Category_electronics",
+                0.7334504723548889
+            ],
+            [
+                "User_Category_businessman",
+                0.6594308018684387
+            ],
+            [
+                "Payment_Method_debit_card",
+                0.6319922208786011
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.5834277272224426
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.1925964206457138
+            ],
+            [
+                "Is_Weekend",
+                0.18506255745887756
+            ]
+        ],
+        "otp_status": "blocked",
+        "otp_error": "missing_email; keys=['_transaction_id', 'transaction']; email=None; user_email=None",
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "5dcd1dcf-6397-468d-81df-d7f4176c4253",
+        "user_id": "U19",
+        "amount": 407642.56,
+        "timestamp": "2026-06-03 06:12:50",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "electronics",
+        "device_type": "tablet",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 126466.27348148146,
+        "avg_transaction_frequency_next": 1.348148148148148,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.03988807275891304,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                4.934030055999756
+            ],
+            [
+                "Transaction_Amount",
+                1.048876404762268
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                1.0067188739776611
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9929899573326111
+            ],
+            [
+                "Merchant_Category_electronics",
+                0.7355578541755676
+            ],
+            [
+                "Payment_Method_debit_card",
+                0.571975827217102
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.533856987953186
+            ],
+            [
+                "User_Category_businessman",
+                0.16569408774375916
+            ],
+            [
+                "Is_Night",
+                0.1171012744307518
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.04919292777776718
+            ]
+        ],
+        "otp_status": "blocked",
+        "otp_error": "missing_email; keys=['_transaction_id', 'transaction']; email=None; user_email=None",
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "3d6f0c78-febe-4313-83d3-a4ee08e7b96e",
+        "user_id": "U19",
+        "amount": 205901.28,
+        "timestamp": "2026-06-03 06:12:50",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "electronics",
+        "device_type": "tablet",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 1.0,
+        "avg_transaction_amount_used": 124367.94298507462,
+        "avg_transaction_frequency_used": 1.3507462686567164,
+        "avg_transaction_amount_next": 124971.89362962963,
+        "avg_transaction_frequency_next": 1.348148148148148,
+        "legit_count_next": 135,
+        "reconstruction_error": 0.01989891193807125,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": false,
+        "confirmed_legit": false,
+        "top_features": [],
+        "otp_status": null,
+        "otp_error": null,
+        "training_quarantined": false
+    },
+    {
+        "transaction_id": "04f5444c-d4be-47a5-9812-891252e97302",
+        "user_id": "U19",
+        "amount": 571948.0,
+        "timestamp": "2026-06-03 06:12:50",
+        "transaction_channel": "ecommerce",
+        "payment_method": "debit_card",
+        "merchant_category": "electronics",
+        "device_type": "mobile",
+        "device_location": "Karachi",
+        "transaction_ip_address_location": "Karachi",
+        "transaction_frequency": 2.0,
+        "avg_transaction_amount_used": 124971.89362962963,
+        "avg_transaction_frequency_used": 1.348148148148148,
+        "avg_transaction_amount_next": 128258.48264705883,
+        "avg_transaction_frequency_next": 1.3529411764705883,
+        "legit_count_next": 136,
+        "reconstruction_error": 0.0785488560795784,
+        "threshold": 0.020464585348963737,
+        "is_anomaly": true,
+        "confirmed_legit": false,
+        "top_features": [
+            [
+                "Deviation_Amount",
+                13.3762788772583
+            ],
+            [
+                "Transaction_Amount",
+                2.868170976638794
+            ],
+            [
+                "Transaction_IP_Address_Location_Karachi",
+                1.0067040920257568
+            ],
+            [
+                "Device_Location_Karachi",
+                0.9978614449501038
+            ],
+            [
+                "Device_Change",
+                0.9271171689033508
+            ],
+            [
+                "Merchant_Category_electronics",
+                0.7343496680259705
+            ],
+            [
+                "Payment_Method_debit_card",
+                0.6558094620704651
+            ],
+            [
+                "Transaction_Channel_ecommerce",
+                0.6094386577606201
+            ],
+            [
+                "User_Category_businessman",
+                0.25285962224006653
+            ],
+            [
+                "Avg_Transaction_Amount",
+                0.07480953633785248
+            ]
+        ],
+        "otp_status": "blocked",
+        "otp_error": "missing_email; keys=['_transaction_id', 'transaction']; email=None; user_email=None",
+        "training_quarantined": false
     }
 ]
