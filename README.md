@@ -196,11 +196,32 @@ Set the `GMAIL_ADDRESS` and `GMAIL_APP_PASSWORD` environment variables with vali
 
 ### Testing
 
-Run the model test script:
+The system includes a Shopify-style storefront client for testing the fraud detection system:
 
-```bash
-python test_model.py
-```
+1. **Start the backend API**
+   ```bash
+   python Flask_api.py --host 127.0.0.1 --port 5000
+   ```
+
+2. **Start the storefront client** (in a new terminal)
+   ```bash
+   cd storefront-client
+   python -m http.server 5501
+   ```
+
+3. **Open in browser**
+   ```
+   http://localhost:5501
+   ```
+
+The storefront client provides:
+- Product selection and cart management
+- Realistic checkout form with card details
+- Layer 1: Card authentication with OTP verification
+- Layer 2: Fraud prediction model analysis
+- Transaction result display with anomaly scores
+
+This frontend is separate from the main dashboard and is specifically designed for end-to-end testing of the fraud detection pipeline.
 
 ## License
 
